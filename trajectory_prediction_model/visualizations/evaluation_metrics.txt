@@ -1,0 +1,9 @@
+Test Loss: 0.000534
+Overall RMSE: 0.0321 meters
+
+RMSE by prediction step:
+Step 1: 0.0198 meters
+Step 2: 0.0248 meters
+Step 3: 0.0297 meters
+Step 4: 0.0388 meters
+Step 5: 0.0421 meters
